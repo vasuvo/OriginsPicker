@@ -1,0 +1,8 @@
+name: OriginsPicker
+version: "${version}"
+main: io.vasuvo.originspicker.OriginsPickerPlugin
+api-version: "26.3"
+description: Lets the Orb of Origin in Origins-Reborn ask for every layer (element and race) instead of only the first.
+authors: [vasuvo]
+website: https://github.com/vasuvo/OriginsPicker
+depend: [Origins-Reborn]
